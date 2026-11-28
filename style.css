@@ -35,9 +35,14 @@ ul {
 }
 
 .logo {
-    font-size: 34px;
-    font-weight: 800;
-    letter-spacing: -2px;
+    display: flex;
+    color: #000;
+}
+
+.logo__img {
+    display: block;
+    width: 100px;
+    height: auto;
 }
 
 .nav {
@@ -212,13 +217,7 @@ ul {
     width: 56px;
     height: 56px;
     border-radius: 50%;
-    background: #0077ff;
-    color: #fff;
-    font-weight: 800;
-    font-size: 20px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    display: block;
 }
 
 .company__name {
@@ -292,8 +291,14 @@ ul {
 }
 
 .footer__logo {
-    font-size: 30px;
-    font-weight: 800;
+    display: flex;
+    color: #fff;
+}
+
+.footer__logo-img {
+    display: block;
+    width: 120px;
+    height: auto;
 }
 
 .footer__copy {
@@ -342,8 +347,8 @@ ul {
         padding: 10px 6px 8px;
     }
 
-    .logo {
-        font-size: 26px;
+    .logo__img {
+        width: 72px;
     }
 
     .nav,
@@ -353,23 +358,15 @@ ul {
 
     .burger {
         display: flex;
-        flex-direction: column;
+        align-items: center;
         justify-content: center;
-        gap: 3px;
         width: 30px;
         height: 30px;
         border: none;
         border-radius: 8px;
         background: #f2f2f2;
         cursor: pointer;
-        padding: 0 9px;
-    }
-
-    .burger span {
-        display: block;
-        height: 1.5px;
-        background: #000;
-        border-radius: 1px;
+        color: #000;
     }
 
     .breadcrumbs {
@@ -461,7 +458,6 @@ ul {
         flex-basis: 52px;
         width: 52px;
         height: 52px;
-        font-size: 18px;
     }
 
     .company__name {
@@ -512,8 +508,8 @@ ul {
         gap: 14px;
     }
 
-    .footer__logo {
-        font-size: 26px;
+    .footer__logo-img {
+        width: 104px;
     }
 
     .btn--white {

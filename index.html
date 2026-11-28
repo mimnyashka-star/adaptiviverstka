@@ -9,16 +9,22 @@
 <body>
     <div class="container">
         <header class="header">
-            <a href="#" class="logo">ADC</a>
+            <a href="#" class="logo" aria-label="ADC">
+                <svg class="logo__img" width="100" height="32" viewBox="0 0 100 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0 32 12 0h8l12 32h-8l-2.6-7H10.6L8 32Zm13.2-14h5.6L16 10.4Z"/>
+                    <path fill-rule="evenodd" d="M36 0h12a16 16 0 0 1 0 32H36Zm7 7v18h4.5a9 9 0 0 0 0-18Z"/>
+                    <path d="M90.04 6.42A12.5 12.5 0 1 0 90.04 25.58" fill="none" stroke="currentColor" stroke-width="7"/>
+                </svg>
+            </a>
             <nav class="nav">
                 <a href="#" class="nav__link">Вакансии</a>
                 <a href="#" class="nav__link">Работодателям</a>
             </nav>
             <a href="#" class="btn btn--primary header__btn">Опубликовать</a>
             <button class="burger" type="button" aria-label="Меню">
-                <span></span>
-                <span></span>
-                <span></span>
+                <svg width="14" height="12" viewBox="0 0 14 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M1 1.5h12M1 6h12M1 10.5h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
             </button>
         </header>
 
@@ -53,7 +59,9 @@
 
                     <section class="card company">
                         <div class="company__head">
-                            <span class="company__icon">VK</span>
+                            <svg class="company__icon" width="56" height="56" viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ВКонтакте">
+                                <circle cx="28" cy="28" r="28" fill="#0077FF"/>
+                            </svg>
                             <h2 class="company__name">ВКонтакте</h2>
                         </div>
                         <p class="company__text">Универсальное средство для общения и поиска друзей и одноклассников, которым ежедневно пользуются десятки миллионов человек.</p>
@@ -88,7 +96,7 @@
         <footer class="footer">
             <div class="footer__left">
                 <div class="footer__brand">
-                    <a href="#" class="footer__logo">Mattee</a>
+                    <a href="#" class="footer__logo" aria-label="Mattee"><svg class="footer__logo-img" width="117" height="26" viewBox="1.68 0.00 117.38 26.42" fill="currentColor" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mattee"><path d="M1.68 26H7.83V14.74C7.83 13.03 7.71 9.91 7.64 6.93C8.5 9.96 9.37 13.07 9.91 14.74L13.72 26H18.79L22.53 14.74C23.09 13 23.98 9.74 24.85 6.58C24.78 9.67 24.64 12.97 24.64 14.74V26H30.8V0H21.5L18.18 10.21C17.69 11.87 16.91 14.73 16.26 17.19C15.62 14.73 14.81 11.87 14.31 10.21L10.96 0H1.68Z M39.44 26.31C42.04 26.31 43.69 25.41 44.79 23.42H44.86V26H50.73V13.59C50.73 9.53 47.78 7.17 42.42 7.17C37.08 7.17 34.06 9.54 33.8 13.54H39.38C39.51 12.28 40.54 11.48 42.21 11.48C43.8 11.48 44.78 12.23 44.78 13.33V13.42C44.78 14.52 43.57 14.78 40.27 15.06C36.35 15.37 33.12 16.72 33.12 20.85C33.12 24.52 35.75 26.31 39.44 26.31ZM41.27 22.39C39.8 22.39 38.81 21.71 38.81 20.57C38.81 19.37 39.96 18.71 41.57 18.46C43.05 18.22 44.18 17.99 44.83 17.69V19.37C44.83 21.18 43.28 22.39 41.27 22.39Z M65.33 7.57H61.54V2.55H55.52V7.57H52.38V12.21H55.52V20.82C55.52 24.39 57.51 26 61.93 26H65.33V21.36H63.26C61.91 21.36 61.54 20.99 61.54 19.81V12.21H65.33Z M78.99 7.57H75.21V2.55H69.19V7.57H66.05V12.21H69.19V20.82C69.19 24.39 71.18 26 75.59 26H78.99V21.36H76.92C75.57 21.36 75.21 20.99 75.21 19.81V12.21H78.99Z M89.78 26.42C94.44 26.42 98.15 23.82 98.83 20.1H93.44C93.01 21.32 91.75 22.09 89.99 22.09C87.61 22.09 86.22 20.61 86.15 18.27H98.97V16.65C98.97 11.06 95.15 7.15 89.62 7.15C84.16 7.15 80.29 11.17 80.29 16.79C80.29 22.41 84.12 26.42 89.78 26.42ZM86.18 14.68C86.45 12.74 87.75 11.59 89.78 11.59C91.79 11.59 93.11 12.74 93.37 14.68Z M109.86 26.42C114.52 26.42 118.24 23.82 118.92 20.1H113.53C113.09 21.32 111.83 22.09 110.07 22.09C107.7 22.09 106.3 20.61 106.23 18.27H119.06V16.65C119.06 11.06 115.24 7.15 109.71 7.15C104.24 7.15 100.37 11.17 100.37 16.79C100.37 22.41 104.21 26.42 109.86 26.42ZM106.27 14.68C106.53 12.74 107.84 11.59 109.86 11.59C111.87 11.59 113.2 12.74 113.46 14.68Z"/></svg></a>
                     <a href="#" class="btn btn--white">Опубликовать вакансию</a>
                 </div>
                 <p class="footer__copy">© 2025</p>
