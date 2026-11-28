@@ -213,11 +213,21 @@ ul {
 }
 
 .company__icon {
+    position: relative;
     flex: 0 0 56px;
     width: 56px;
     height: 56px;
     border-radius: 50%;
-    display: block;
+    background: #0077ff;
+    overflow: hidden;
+}
+
+.company__icon img {
+    position: absolute;
+    top: 34.73%;
+    left: 21.28%;
+    width: 57.44%;
+    height: 35.83%;
 }
 
 .company__name {
